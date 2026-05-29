@@ -27,8 +27,8 @@ app.post("/create-checkout", async (req, res) => {
         },
       ],
       mode: "payment",
-      success_url: "https://yoursite.com/thank-you",
-      cancel_url: "https://yoursite.com/donate",
+      success_url: "http://theibogasource.com/heaven-on-earth",
+      cancel_url: "http://theibogasource.com/heaven-on-earth",
     });
 
     res.json({ url: session.url });
